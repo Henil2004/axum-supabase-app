@@ -1,0 +1,20 @@
+[package]
+name = "login_auth"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = { version = "0.6", features = ["macros", "headers"] }
+hyper = "0.14"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dotenvy = "0.15"
+reqwest = { version = "0.11", features = ["json"] }
+uuid = { version = "1", features = ["v4"] }
+argon2 = "0.4"
+rand = "0.8"
+jsonwebtoken = "8"
+time = "0.3"
+base64 = "0.21"
+urlencoding = "2.1"
